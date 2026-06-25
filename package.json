@@ -1,0 +1,26 @@
+{
+  "name": "news-digest-generator",
+  "version": "1.0.0",
+  "description": "Automated News Digest Generator with Design Patterns",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ]
+  },
+  "author": "Venkat",
+  "license": "MIT"
+}
